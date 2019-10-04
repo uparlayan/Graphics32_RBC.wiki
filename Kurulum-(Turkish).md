@@ -83,7 +83,7 @@ Graphics32 Kütüphanesi herhangi bir hata (Error) mesajı vermediyse kurulmuşt
 
 ### GR32PNG Kütüphanesinin Kurulması
 
-Bu kütüphanenin kurulması için herhangi bir paket tanımlanmamıştır. Dolayısıyla kaynak kodların olduğu klasörü Delphi'ye tanıtmak yeterlidir. ( **Aşağıdaki kütüphaneleri Delphi'ye kurmalısınız.** Başlıklı konuda tarif edilen talimatları izlemeniz yeterli. )
+Bu kütüphanenin kurulması için herhangi bir paket tanımlanmamıştır. Dolayısıyla kaynak kodların olduğu klasörü Delphi'ye tanıtmak yeterlidir. ( **[Graphics32 ve GR32PNG Kutüphanesinin Tanıtılması](https://github.com/uparlayan/Graphics32_RBC/wiki/Kurulum-(Turkish)#graphics32-ve-gr32png-kut%C3%BCphanesinin-tan%C4%B1t%C4%B1lmas%C4%B1)** Başlıklı konuda tarif edilen talimatları izlemeniz yeterli. )
 
 ## Graphics32_RBC Kütüphanesinin Kurulması
 
