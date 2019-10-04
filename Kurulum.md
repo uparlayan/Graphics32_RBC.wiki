@@ -19,7 +19,7 @@ Bu Kütüphaneleri aşağıdaki linklerden indirin ve bilgisayarınızda kütüp
 
 ### Graphics32 ve GR32PNG Kutüphanesinin Tanıtılması
 
-Amacımız "Graphics32\Sources" ve "Graphics32_RBC\Sources" klasörülerini Delphi IDE'sine tanıtmak olacak. Bunun için aşağıdaki adımları sırasıyla uygulamalısınız.
+Amacımız **Graphics32\Sources**, **GR32PNG** ve **Graphics32_RBC\Sources** klasörülerini Delphi IDE'sine tanıtmak olacak. Bunun için aşağıdaki adımları sırasıyla uygulamalısınız.
 
 1. Delphi'yi açın
 2. **Tools** menüsünden **Options**'u açın. **Options** penceresinde soldaki menü ağacından **Delphi Options** altındaki **Library** sayfasına geçin. Aşağıdakine benzer biçimde gözükmeli;
@@ -27,7 +27,7 @@ Amacımız "Graphics32\Sources" ve "Graphics32_RBC\Sources" klasörülerini Delp
 4. **Directories** penceresindeki **Greyed items denote invalid path.** satırının sağındaki **Klasör** butonuna basın.
 5. **Klasör Seçim** penceresi çıkacaktır. Bu pencerede "daha önceden not ettiğiniz klasörlerdeki" **sources** alt klasörlerini bulun ve **Klasör Seç** butonuna basın. Pencere kapanıp bir önceki pencereye geçiş yapılacak. 
 6. **Directories** Penceresindeki **ADD** butonu aktif hale gelecektir. (Eğer seçtiğiniz klasör listede yok ise!)
-7. Hem "Graphics32\Sources", hem de "Graphics32_RBC\Sources" klasörlerini listeye eklemek için 4. ve 5. adımları tekrarlayın.
+7. Hem **Graphics32\Sources**, hem **GR32PNG**, hem de **Graphics32_RBC\Sources** klasörlerini listeye eklemek için 4. ve 5. adımları tekrarlayın.
 8. **OK** butonuna basarak **Directories** penceresini kapatın.
 9. **OK** butonuna basarak **Options** penceresini kapatın.
 
@@ -36,3 +36,11 @@ Amacımız "Graphics32\Sources" ve "Graphics32_RBC\Sources" klasörülerini Delp
 Bunun için aşağıdaki linkteki talimatları uygulayın;
 
 > https://graphics32.github.io/Docs/Installation.htm
+
+Veya özet olarak aşağıdaki adımları izleyin; (Delphi 10.2 için olan sürümü örnek olarak kullandım)
+
+1. GR32_D.dproj dosyasını açın
+2. Project Manager penceresinde GR32 grup projesine sağ tıklayıp "Build All" komutunu verin.
+3. Project Manager penceresinde GR32 grup projesine sağ tıklayıp "Compile All" komutunu verin.
+4. Project Manager penceresinde GR32_DRX2.bpl paketine sağ tıklayıp **Install** butonuna basın.
+5. File menüsünden Close All komutunu verin.
