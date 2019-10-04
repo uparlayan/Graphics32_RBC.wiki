@@ -58,11 +58,11 @@ Bunun için aşağıdaki linkteki talimatları uygulayın;
 Veya özet olarak aşağıdaki adımları izleyin; (Delphi 10.2 için olan sürümü örnek olarak kullandım)
 
 1. GR32_D.dproj dosyasını açın
-2. Project Manager penceresinde GR32 grup projesine sağ tıklayıp "Build All" komutunu verin.
+2. Project Manager penceresinde GR32 grup projesine sağ tıklayıp **Build All** komutunu verin.
 
 ![b1](https://user-images.githubusercontent.com/24311198/66191009-f8c9c880-e695-11e9-9552-6d596f120a96.png)
 
-3. Project Manager penceresinde GR32 grup projesine sağ tıklayıp "Compile All" komutunu verin.
+3. Project Manager penceresinde GR32 grup projesine sağ tıklayıp **Compile All** komutunu verin.
 
 ![b2](https://user-images.githubusercontent.com/24311198/66191011-f8c9c880-e695-11e9-9391-11c88bdbbfda.png)
 
@@ -70,6 +70,53 @@ Veya özet olarak aşağıdaki adımları izleyin; (Delphi 10.2 için olan sür�
 
 ![b3](https://user-images.githubusercontent.com/24311198/66191013-f8c9c880-e695-11e9-96eb-1ba54bdd3baa.png)
 
-5. File menüsünden Close All komutunu verin.
+5. File menüsünden **Close All** komutunu verin.
 
 ![b4](https://user-images.githubusercontent.com/24311198/66191014-f8c9c880-e695-11e9-8165-629bfe2f666c.png)
+
+Graphics32 Kütüphanesi herhangi bir hata (Error) mesajı vermediyse kurulmuştur. Bu noktada Delphi'yi kapatıp yeniden açalım.
+
+***
+
+### GR32PNG Kütüphanesinin Kurulması
+
+Bu kütüphanenin kurulması için herhangi bir paket tanımlanmamıştır. Dolayısıyla kaynak kodların olduğu klasörü Delphi'ye tanıtmak yeterlidir. ( **Aşağıdaki kütüphaneleri Delphi'ye kurmalısınız.** Başlıklı konuda tarif edilen talimatları izlemeniz yeterli. )
+
+## Graphics32_RBC Kütüphanesinin Kurulması
+
+Graphics32 kurulumunu ve GR32PNG kütüphanesinin yolunu Delphi'ye tanıttıktan sonra aşağıdaki adımları sırasıyla izleyin. 
+(Bu örnekte Delphi'nin 10.2 nolu Tokyo sürümünü örnek olarak kullandım. )
+
+1. Graphics32_RBC\Packages\XE102 klasöründeki **Graphics32_RBC_XE10_2.dproj** paketini Delphi'de açın.
+
+![c1](https://user-images.githubusercontent.com/24311198/66193807-0eda8780-e69c-11e9-99d8-812edd179ca4.png)
+
+2. Paket adına sağ tıklayın ve **Build All** komutunu verin.
+
+![c2](https://user-images.githubusercontent.com/24311198/66193809-0eda8780-e69c-11e9-8630-56d62668fdd0.png)
+
+3. Paket adına sağ tıklayın ve **Compile All** komutunu verin.
+
+![c3](https://user-images.githubusercontent.com/24311198/66193812-0f731e00-e69c-11e9-8b37-dbefeeae930c.png)
+
+4. Paket adına sağ tıklayın ve **Install** komutunu verin.
+
+![c4](https://user-images.githubusercontent.com/24311198/66193814-0f731e00-e69c-11e9-9af1-b22db4f72674.png)
+
+5. Paketin kurulumunda herhangi bir hata ( Error ) almadıysanız aşağıdaki bilgi penceresi gözükmelidir.
+
+![c5](https://user-images.githubusercontent.com/24311198/66193816-0f731e00-e69c-11e9-893d-8c89d54d0296.png)
+
+Bu noktada BPL dosyasının IDE'ye yeniden yüklenmesini sağlamak için Delphi'yi kapatıp, yeniden açalım.
+
+### Son Kontroller
+
+Tüm talimatlara sırasıyla uyduysanız ve Delphi kurulumunuzda herhangi bir eksiklik yok ise Component Palette kısmında aşağıdaki gibi bir sekme görmelisiniz.
+
+![d1](https://user-images.githubusercontent.com/24311198/66194424-16e6f700-e69d-11e9-8d68-6f861ab0f516.png)
+
+Tool Palette kullanırsanız orada da aşağıdaki gibi bir grup eklenmiş olmalıdır.
+
+![d2](https://user-images.githubusercontent.com/24311198/66194422-16e6f700-e69d-11e9-8f99-cbc3ee494e81.png)
+
+Güle güle kullanın :) Projelerinizdeki ekran görüntülerini bizimle paylaşmaktan çekinmeyin, nasıl güzellikler ortaya çıkarttığınızı gerçekten merak ediyoruz ;)
