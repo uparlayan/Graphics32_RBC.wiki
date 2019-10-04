@@ -1,6 +1,9 @@
 # Kurulum
 Bu kütüphaneyi kurmadan önce, ihtiyaç duyulan diğer kütüphaneleri kurmak ve kütüphane yolunu IDE'ye tanıtmak gerekir. Sırasıyla bu adımları anlatalım.
 
+## Gereklilikler, Zorunluluklar
+Bu bileşen paketi Delphi'nin XE6 ve sonrasında kullanılabilir. Daha eski sürümleri maalesef destekleyemiyoruz. Bu noktada Delphi'nin güncel Community Edition'ları ihtiyacınızı fazlasıyla karşılayacaktır.
+
 ## Bağımlılıklar
 Bu kütüphane, aşağıdaki kütüphanelere bağımlıdır, dolayısıyla önce o kütüphanelerin kurulması veya tanıtılması şarttır. 
 
