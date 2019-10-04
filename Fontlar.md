@@ -1,5 +1,4 @@
-## Fontlar
-Demolarda belli bir görsel kaliteyi yakalamak adına kişisel ve ticari kullanıma açık, açık kaynaklı bazı yazı tipleri kullandık. 
+Demolarda belli bir görsel kaliteyi yakalamak adına kişisel ve ticari kullanıma açık, bazı özgür yazı tipleri kullandık. 
 
 Bu Fontlara aşağıdaki linkten erişebilir ve bilgisayarınıza kurabilirsiniz.
 
