@@ -87,7 +87,7 @@ The Graphics32 Library was installed if it did not display an error message. At 
 
 No packages have been defined for the installation of this library. Therefore, it is sufficient to introduce the folder containing the source code to Delphi.
 
-( **[Graphics32 ve GR32PNG Kutüphanesinin Tanıtılması](https://github.com/uparlayan/Graphics32_RBC/wiki/Kurulum-(Turkish)#graphics32-ve-gr32png-kut%C3%BCphanesinin-tan%C4%B1t%C4%B1lmas%C4%B1)** Başlıklı konuda tarif edilen talimatları izlemeniz yeterli. )
+( Just follow the instructions described in **[Introducing the library of Graphics32 and GR32PNG](https://github.com/uparlayan/Graphics32_RBC/wiki/(EN)-Installation#introducing-the-library-of-graphics32-and-gr32png)** )
 
 ## Installing the Graphics32_RBC Library
 
