@@ -1,1 +1,2 @@
 > Potansif Yazılım Hizmetleri - Uğur PARLAYAN - [uparlayan@potansif.com](uparlayan@potansif.com) - 090 537 953 0593
+> Potansif Software Services - Uğur PARLAYAN - [uparlayan@potansif.com](uparlayan@potansif.com) - 090 537 953 0593
