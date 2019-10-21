@@ -20,7 +20,7 @@ Download these libraries from the links below and open them in a folder on your 
 
 ## Preparing Dependencies
 
-### Graphics32 ve GR32PNG Kutüphanesinin Tanıtılması
+### Introducing the library of Graphics32 and GR32PNG
 
 Our goal is to introduce the **Graphics32\Source**, **GR32PNG** and **Graphics32_RBC\Sources** folders to the Delphi IDE. To do this, you must follow the steps below.
 
