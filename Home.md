@@ -16,8 +16,6 @@ Aşağıdaki kütüphanenin ise Delphi IDE'sine önceden tanıtılmış olması 
 
 Bu bileşen paketi @graphics32 kütüphanesinin yeteneklerinden faydalanarak iş uygulamalarında grafikler, dashboard öğeleri gibi görsel nesnelerin üretilmesinde kullanılması amaçlanmıştır.
 
-Bu bileşen paketi hali hazırda geliştirilmesi tamamlanmış daha büyük bir paketin çok ufak bir bölümünü kapsamakta ve programlama açısından bilgilendirme maksadıyla yayınlanmıştır. Bazı bileşenleri hafifletilmiş sürümleri zamanla buraya eklenecektir.
-
 > **Delphi'nin XE6 sürümünden itibaren desteklenmektedir.**
 
 > **Lazarus ile test edilmedi.**
