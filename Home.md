@@ -35,8 +35,6 @@ The path to the following library should be pre-promoted to Delphi IDE;
 
 This component package is intended to be used in business applications to produce visual objects such as graphics and dashboard elements, taking advantage of the capabilities of the @graphics32 library.
 
-This component package contains a very small portion of a larger package that has already been developed and has been published for informational purposes in terms of programming. Lightweight versions of some components will be added here over time.
-
 > **Supported from XE6 version of Delphi.**
 
 > **It was not tested with Lazarus.**
